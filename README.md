@@ -246,4 +246,4 @@ passes). Layout knobs and the figure list are documented in `poster/README.md`.
 David Farah, Lars Hecker, Raman Besenfelder, Fatemeh Sadat Daneshmand,
 Elisabetta Fedele, Linfei Pan.
 
-Computer Vision and Geometry Group, ETH Zurich (Fatemeh Sadat Daneshmand: ZHAW).
+Computer Vision and Geometry Group, ETH Zurich (Fatemeh Sadat Daneshmand: ETH and ZHAW).
